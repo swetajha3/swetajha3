@@ -1,4 +1,4 @@
-# ello! 👋
+# ello! 
 
 I'm **Sweta**, a 2nd-year Information Technology student.
 
