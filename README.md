@@ -1,80 +1,67 @@
-<img src="assets/terminal.svg" alt="$ whoami: sweta. IT student, full-stack and web3 developer." width="100%"/>
+<img src="assets/terminal.svg" alt="$ whoami: sweta. first-year IT student in Kolkata. sleeps, codes occasionally. trying to make tech a little cooler: friendly on the outside, secure underneath." width="100%"/>
 
 <p>
-  <a href="https://www.linkedin.com/in/swetuhh"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=2f81f7" alt="LinkedIn"/></a>
-  <a href="https://swetajha3.github.io"><img src="https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=githubpages&logoColor=2f81f7" alt="Portfolio"/></a>
-  <a href="https://x.com/eeeaaaano"><img src="https://img.shields.io/badge/X-161b22?style=flat-square&logo=x&logoColor=2f81f7" alt="X"/></a>
-  <a href="https://letterboxd.com/tawishes/"><img src="https://img.shields.io/badge/Letterboxd-161b22?style=flat-square&logo=letterboxd&logoColor=2f81f7" alt="Letterboxd"/></a>
+  <a href="https://swetajha3.github.io"><img src="https://img.shields.io/badge/~/portfolio-161b22?style=flat-square&logo=githubpages&logoColor=2f81f7" alt="portfolio"/></a>
+  <a href="https://www.linkedin.com/in/swetuhh"><img src="https://img.shields.io/badge/linkedin-161b22?style=flat-square&logo=linkedin&logoColor=2f81f7" alt="LinkedIn"/></a>
+  <a href="https://x.com/eeeaaaano"><img src="https://img.shields.io/badge/x-161b22?style=flat-square&logo=x&logoColor=2f81f7" alt="X"/></a>
+  <a href="https://letterboxd.com/tawishes/"><img src="https://img.shields.io/badge/letterboxd-161b22?style=flat-square&logo=letterboxd&logoColor=2f81f7" alt="Letterboxd"/></a>
 </p>
 
-## `/highlights`
+i like building things that feel a little more fun to use than they strictly need to be. most of what's here started at a hackathon, or at 1am with an idea that seemed reasonable at the time.
 
-- 🏆 3rd prize &amp; track winner, CodeVoyage hackathon
-- 🚀 top 30, HackNPitch, Jadavpur University · Nov 2026
-- ⛓️ PassPay Escrow, built for a Stellar hackathon · Dec 2026
+## `/currently`
 
-## `/focus`
+```text
+building    passpay-escrow   passkeys instead of seed phrases, so nobody has
+                             to guard 24 words on a sticky note
+tinkering   idea-machine     it names your song so you don't have to
+poking at   go               by way of a stellar wallet
+practising  dsa, in java     one leetcode problem at a time
+reading     kafka            for fun. apparently.
+```
 
-<p>
-  <img src="https://img.shields.io/badge/full--stack_web-161b22?style=for-the-badge&logo=nextdotjs&logoColor=2f81f7" alt="full--stack web"/>
-  <img src="https://img.shields.io/badge/web3_%C2%B7_Stellar-161b22?style=for-the-badge&logo=stellar&logoColor=2f81f7" alt="web3 · Stellar"/>
-  <img src="https://img.shields.io/badge/AI_agents-161b22?style=for-the-badge" alt="AI agents"/>
-  <img src="https://img.shields.io/badge/UI%2FUX-161b22?style=for-the-badge&logo=figma&logoColor=2f81f7" alt="UI%2FUX"/>
-  <img src="https://img.shields.io/badge/DSA_in_Java-161b22?style=for-the-badge&logo=openjdk&logoColor=2f81f7" alt="DSA in Java"/>
-  <img src="https://img.shields.io/badge/hackathons-161b22?style=for-the-badge&logo=devpost&logoColor=2f81f7" alt="hackathons"/>
-</p>
+## `/things-i-made`
 
-## `/builds`
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/swetajha3/passpay-escrow"><img src="assets/pins/passpay-escrow.svg" alt="passpay-escrow" width="100%"/></a>
+<sub>crypto, minus the part where you lose your seed phrase. built for a stellar hackathon.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/swetajha3/Agentshield"><img src="assets/pins/Agentshield.svg" alt="Agentshield" width="100%"/></a>
+<sub>an AI agent with your card is fine. an AI agent with your card and no rules is a story.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://swetajha3.github.io/ascii-tree/"><img src="assets/pins/ascii-tree.svg" alt="ascii-tree" width="100%"/></a>
+<sub>a christmas tree made of text that you decorate by waving at your webcam. <a href="https://swetajha3.github.io/ascii-tree/">try it →</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://swetajha3.github.io/digital-photobooth/"><img src="assets/pins/digital-photobooth.svg" alt="digital-photobooth" width="100%"/></a>
+<sub>the photobooth, minus the queue and the coins. <a href="https://swetajha3.github.io/digital-photobooth/">strike a pose →</a></sub>
+</td>
+</tr>
+</table>
 
-| project | what it does |
-| :-- | :-- |
-| [**PassPay Escrow**](https://github.com/swetajha3/passpay-escrow) | Passkey sign-in instead of seed phrases, plus a USDC escrow verified end to end on Stellar testnet. `Next.js` `TypeScript` `Go` |
-| [**AgentShield**](https://github.com/swetajha3/Agentshield) | Checks every payment an AI agent tries to make, and stops the ones that break your rules. `React` `Vite` `Tailwind` |
-| [**Idea Machine**](https://github.com/swetajha3/idea-machine) · [live](https://idea-machine-woad.vercel.app) | Type in a song or short-film idea and get YouTube-ready titles, a description and hashtags in seconds. `JavaScript` |
-| [**ascii-tree**](https://github.com/swetajha3/ascii-tree) · [live](https://swetajha3.github.io/ascii-tree/) | A Christmas tree made of text, with webcam hand-gesture control, a shared letter wall, an advent calendar and secret santa. `Canvas` `MediaPipe` `Firebase` |
-| [**Memory Booth**](https://github.com/swetajha3/digital-photobooth) · [live](https://swetajha3.github.io/digital-photobooth/) | A digital photobooth: strike a pose and take home a little photo strip. `JavaScript` |
-| [**MovieDiary**](https://github.com/swetajha3/movie-diary) · [live](https://swetajha3.github.io/movie-diary/) | A personal film journal: discover films, write reviews, build a watchlist. `HTML` `JavaScript` |
-| [**dAppSubManagement**](https://github.com/swetajha3/dAppSubManagement) | Subscription management on Stellar: a Soroban smart contract with a Next.js client. `Rust` `TypeScript` |
+<sub>the rest live in <a href="https://github.com/swetajha3?tab=repositories">repositories</a>, in various states of finished.</sub>
 
-## `/stack`
+## `/beyond-code`
 
-<b><sub>languages</sub></b><br/>
-<img src="https://skillicons.dev/icons?i=java,c,js,ts,go,rust,solidity,html,css&theme=dark" alt="Java, C, JavaScript, TypeScript, Go, Rust, Solidity, HTML, CSS"/>
+- 📚 **reading** &nbsp;Kafka, Plath, Camus, Woolf. light, cheerful stuff.
+- 🎬 **watching** &nbsp;anything from *Interstellar* to *Little Women*. it all gets logged on [letterboxd](https://letterboxd.com/tawishes/), and some of it in a [film diary i built](https://swetajha3.github.io/movie-diary/) for no good reason.
+- 🏁 **hackathons** &nbsp;3rd prize & a track win at CodeVoyage, top 30 at HackNPitch. mostly there for the deadline that turns ideas into code.
+- 🧪 **unnecessary experiments** &nbsp;a photobooth, a tree made of text, a robot that gives tours of [my portfolio](https://swetajha3.github.io). none of them were asked for.
 
-<b><sub>frontend</sub></b><br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=dark" alt="React, Next.js, Tailwind, Vite"/>
+## `/tools`
 
-<b><sub>backend &amp; tools</sub></b><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,firebase,git,github,vercel,vscode&theme=dark" alt="Node.js, Firebase, Git, GitHub, Vercel, VS Code"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,go,java,tailwind,firebase,rust,solidity&theme=dark" alt="React, Next.js, TypeScript, JavaScript, Go, Java, Tailwind, Firebase, Rust, Solidity"/>
 
 ## `/activity`
 
 <img src="assets/activity.svg" alt="contribution activity: last 30 days, streaks and a 12-week heatmap" width="100%"/>
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=swetajha3&show_icons=true&bg_color=0d1117&title_color=2f81f7&icon_color=2f81f7&text_color=c9d1d9&border_color=30363d" alt="GitHub stats" width="49%"/>
-  <img src="https://streak-stats.demolab.com?user=swetajha3&background=0d1117&border=30363d&stroke=30363d&ring=2f81f7&fire=2f81f7&currStreakNum=2f81f7&currStreakLabel=2f81f7&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e" alt="GitHub streak" width="49%"/>
-</p>
-
-## `/pinned`
-
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/swetajha3/passpay-escrow"><img src="assets/pins/passpay-escrow.svg" alt="passpay-escrow" width="100%"/></a></td>
-<td width="50%"><a href="https://github.com/swetajha3/Agentshield"><img src="assets/pins/Agentshield.svg" alt="Agentshield" width="100%"/></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/swetajha3/idea-machine"><img src="assets/pins/idea-machine.svg" alt="idea-machine" width="100%"/></a></td>
-<td width="50%"><a href="https://github.com/swetajha3/digital-photobooth"><img src="assets/pins/digital-photobooth.svg" alt="digital-photobooth" width="100%"/></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/swetajha3/ascii-tree"><img src="assets/pins/ascii-tree.svg" alt="ascii-tree" width="100%"/></a></td>
-<td width="50%"><a href="https://github.com/swetajha3/movie-diary"><img src="assets/pins/movie-diary.svg" alt="movie-diary" width="100%"/></a></td>
-</tr>
-</table>
-
-## `/contributions`
-
 <img src="assets/calendar.svg" alt="contribution calendar for the last year" width="100%"/>
 
-<p align="center"><sub><code>sweta@github:~$ exit</code> · graphs redraw daily</sub></p>
+<p align="center"><sub><code>sweta@github:~$ logout</code> · thanks for stopping by</sub></p>
