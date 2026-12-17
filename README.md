@@ -1,4 +1,4 @@
-<img src="assets/terminal.svg" alt="$ whoami: sweta. first-year IT student in Kolkata. sleeps, codes occasionally. trying to make tech a little cooler: friendly on the outside, secure underneath." width="100%"/>
+<img src="assets/terminal.svg" alt="$ whoami: sweta. second-year IT student in Kolkata. sleeps, codes occasionally. trying to make tech a little cooler: friendly on the outside, secure underneath." width="100%"/>
 
 <p>
   <a href="https://swetajha3.github.io"><img src="https://img.shields.io/badge/~/portfolio-161b22?style=flat-square&logo=githubpages&logoColor=2f81f7" alt="portfolio"/></a>
