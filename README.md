@@ -12,40 +12,29 @@ i like building things that feel a little more fun to use than they strictly nee
 ## `/currently`
 
 ```text
-building    passpay-escrow   passkeys instead of seed phrases, so nobody has
-                             to guard 24 words on a sticky note
-tinkering   idea-machine     it names your song so you don't have to
-poking at   go               by way of a stellar wallet
-practising  dsa, in java     one leetcode problem at a time
-reading     kafka            for fun. apparently.
+building     passpay-escrow    passkeys instead of seed phrases, so nobody has
+                               to guard 24 words on a sticky note
+
+tinkering    idea-machine      it names your song so you don't have to
+
+poking at    go                by way of a stellar wallet
+
+practising   dsa, in java      one leetcode problem at a time
+
+reading      kafka             for fun. apparently.
 ```
 
 ## `/things-i-made`
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/swetajha3/passpay-escrow"><img src="assets/pins/passpay-escrow.svg" alt="passpay-escrow" width="100%"/></a>
-<sub>crypto, minus the part where you lose your seed phrase. built for a stellar hackathon.</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/swetajha3/Agentshield"><img src="assets/pins/Agentshield.svg" alt="Agentshield" width="100%"/></a>
-<sub>an AI agent with your card is fine. an AI agent with your card and no rules is a story.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://swetajha3.github.io/ascii-tree/"><img src="assets/pins/ascii-tree.svg" alt="ascii-tree" width="100%"/></a>
-<sub>a christmas tree made of text that you decorate by waving at your webcam. <a href="https://swetajha3.github.io/ascii-tree/">try it →</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://swetajha3.github.io/digital-photobooth/"><img src="assets/pins/digital-photobooth.svg" alt="digital-photobooth" width="100%"/></a>
-<sub>the photobooth, minus the queue and the coins. <a href="https://swetajha3.github.io/digital-photobooth/">strike a pose →</a></sub>
-</td>
-</tr>
-</table>
+<p>
+<a href="https://github.com/swetajha3/passpay-escrow"><img src="assets/pins/passpay-escrow.svg" alt="passpay-escrow: crypto, minus the part where you lose your seed phrase. built for a stellar hackathon." width="49.5%"/></a>
+<a href="https://github.com/swetajha3/Agentshield"><img src="assets/pins/Agentshield.svg" alt="Agentshield: an AI agent with your card is fine. an AI agent with your card and no rules is a story." width="49.5%"/></a>
+<br/>
+<a href="https://swetajha3.github.io/ascii-tree/"><img src="assets/pins/ascii-tree.svg" alt="ascii-tree: a christmas tree made of text that you decorate by waving at your webcam." width="49.5%"/></a>
+<a href="https://swetajha3.github.io/digital-photobooth/"><img src="assets/pins/digital-photobooth.svg" alt="digital-photobooth: the photobooth, minus the queue and the coins." width="49.5%"/></a>
+</p>
 
-<sub>the rest live in <a href="https://github.com/swetajha3?tab=repositories">repositories</a>, in various states of finished.</sub>
+the rest live in [repositories](https://github.com/swetajha3?tab=repositories), in various states of finished.
 
 ## `/beyond-code`
 
@@ -60,8 +49,6 @@ reading     kafka            for fun. apparently.
 
 ## `/activity`
 
-<img src="assets/activity.svg" alt="contribution activity: last 30 days, streaks and a 12-week heatmap" width="100%"/>
-
-<img src="assets/calendar.svg" alt="contribution calendar for the last year" width="100%"/>
+<img src="assets/activity.svg" alt="contribution activity: totals, streaks, the last 30 days and the year calendar" width="100%"/>
 
 <p align="center"><sub><code>sweta@github:~$ logout</code> · thanks for stopping by</sub></p>
