@@ -1,42 +1,17 @@
-<table>
-<tr>
-<td width="32%" valign="top">
+<img src="assets/terminal.svg" alt="$ whoami: sweta. IT student, full-stack and web3 developer." width="100%"/>
 
-<p align="center">
-  <img src="https://github.com/swetajha3.png?size=240" alt="sweta" width="150"/>
-</p>
-
-<h3 align="center">sweta</h3>
-<p align="center"><code>@swetajha3</code></p>
-
-<p align="center">hi i sleep and code occasionally.<br/>IT student, Kolkata 🇮🇳</p>
-
-<p align="center">
-  <a href="https://github.com/swetajha3?tab=followers"><img src="https://img.shields.io/github/followers/swetajha3?style=flat-square&logo=github&logoColor=2f81f7&label=followers&labelColor=0d1117&color=161b22" alt="followers"/></a>
-  <a href="https://github.com/swetajha3?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fswetajha3&query=%24.public_repos&style=flat-square&logo=git&logoColor=2f81f7&label=repos&labelColor=0d1117&color=161b22" alt="public repos"/></a>
-</p>
-
-<p align="center">
+<p>
   <a href="https://www.linkedin.com/in/swetuhh"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=2f81f7" alt="LinkedIn"/></a>
   <a href="https://swetajha3.github.io"><img src="https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=githubpages&logoColor=2f81f7" alt="Portfolio"/></a>
   <a href="https://x.com/eeeaaaano"><img src="https://img.shields.io/badge/X-161b22?style=flat-square&logo=x&logoColor=2f81f7" alt="X"/></a>
   <a href="https://letterboxd.com/tawishes/"><img src="https://img.shields.io/badge/Letterboxd-161b22?style=flat-square&logo=letterboxd&logoColor=2f81f7" alt="Letterboxd"/></a>
 </p>
 
-<b>// highlights</b>
+## `/highlights`
 
-<sub>🏆 3rd prize &amp; track winner, CodeVoyage hackathon</sub><br/>
-<sub>🚀 top 30, HackNPitch, Jadavpur University · Nov 2026</sub><br/>
-<sub>⛓️ PassPay Escrow, built for a Stellar hackathon · Dec 2026</sub>
-
-</td>
-<td width="68%" valign="top">
-
-<img src="assets/terminal.svg" alt="$ whoami: sweta. IT student, full-stack and web3 developer." width="100%"/>
-
-</td>
-</tr>
-</table>
+- 🏆 3rd prize &amp; track winner, CodeVoyage hackathon
+- 🚀 top 30, HackNPitch, Jadavpur University · Nov 2026
+- ⛓️ PassPay Escrow, built for a Stellar hackathon · Dec 2026
 
 ## `/focus`
 
