@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="466" viewBox="0 0 400 466" role="img" aria-label="Terminal. whoami: sweta. second-year IT student in Kolkata. sleeps, codes occasionally. trying to make tech a little cooler: friendly on the outside, secure underneath.">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 16px; fill: #c9d1d9; }
+    .p { fill: #2f81f7; } .g { fill: #8b949e; } .c { fill: #3fb950; } .y { fill: #e3b341; }
+    .name { font-size: 46px; font-weight: 700; fill: #2f81f7; }
+    .l { opacity: 0; animation: in .35s ease-out forwards; }
+    .l1 { animation-delay: .2s; } .l2 { animation-delay: .7s; } .l3 { animation-delay: 1.3s; }
+    .l4 { animation-delay: 1.7s; } .l5 { animation-delay: 2.1s; } .l6 { animation-delay: 2.7s; }
+    .l7 { animation-delay: 3.1s; } .l8 { animation-delay: 3.6s; }
+    @keyframes in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+    .cur { animation: blink 1.1s steps(1) 3.8s infinite both; }
+    @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+  </style>
+  <defs>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f81f7" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#2f81f7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x=".5" y=".5" width="399" height="465" rx="12" fill="#161b22" stroke="#30363d"/>
+  <path d="M.5 44.5h399" stroke="#30363d"/>
+  <circle cx="24" cy="22" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="22" r="6" fill="#ffbd2e"/>
+  <circle cx="60" cy="22" r="6" fill="#27c93f"/>
+  <text x="200" y="27" text-anchor="middle" class="g" font-size="13">sweta@github: ~</text>
+
+  <text x="28" y="84" class="l l1"><tspan class="c">sweta@github</tspan><tspan class="g">:</tspan><tspan class="p">~</tspan><tspan class="g">$</tspan> whoami</text>
+  <text x="28" y="138" class="name l l2">sweta</text>
+  <rect x="28" y="150" width="200" height="2" fill="url(#glow)" class="l l2"/>
+
+  <text x="28" y="192" class="l l3"><tspan class="c">sweta@github</tspan><tspan class="g">:</tspan><tspan class="p">~</tspan><tspan class="g">$</tspan> cat about.txt</text>
+  <text x="28" y="220" class="l l4">second-year IT student in Kolkata.</text>
+  <text x="28" y="246" class="l l4">sleeps. codes occasionally.</text>
+  <text x="28" y="272" class="l l4 g">sometimes both at once.</text>
+
+  <text x="28" y="314" class="l l5"><tspan class="c">sweta@github</tspan><tspan class="g">:</tspan><tspan class="p">~</tspan><tspan class="g">$</tspan> cat mission.txt</text>
+  <text x="28" y="342" class="l l6">make tech a little cooler:</text>
+  <text x="28" y="368" class="l l6 p">friendly on the outside,</text>
+  <text x="28" y="394" class="l l6 p">secure underneath.</text>
+
+  <text x="28" y="436" class="l l7"><tspan class="c">sweta@github</tspan><tspan class="g">:</tspan><tspan class="p">~</tspan><tspan class="g">$</tspan></text>
+  <rect class="cur" x="172" y="422" width="10" height="18" fill="#2f81f7"/>
+</svg>

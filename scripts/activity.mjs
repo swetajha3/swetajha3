@@ -1,4 +1,4 @@
-// Draws assets/activity.svg and assets/calendar.svg from the public contribution
+// Draws assets/activity.svg, assets/activity-mobile.svg and assets/pins/*.svg from the public contribution
 // calendar on github.com. No dependencies: run with `node scripts/activity.mjs`.
 import { writeFile, mkdir } from 'node:fs/promises';
 
@@ -136,6 +136,92 @@ ${legend}
 `;
 }
 
+// Phone layout of the same panel (README swaps it in under 600px via <picture>):
+// 2x2 stat tiles, the 30-day chart and only the last 24 weeks of the calendar,
+// with type sized for a ~340px screen.
+function activityMobileSVG(days) {
+  const W = 480;
+  const last = days.slice(-30);
+  const year = days.reduce((s, x) => s + x.count, 0);
+  const month = last.reduce((s, x) => s + x.count, 0);
+  const { cur, best } = streaks(days);
+  const plural = (n) => n + (n === 1 ? ' day' : ' days');
+
+  const tw = (W - 48 - 16) / 2;
+  const tile = (i, v, k) => `<g transform="translate(${24 + (i % 2) * (tw + 16)},${64 + Math.floor(i / 2) * 80})">
+    <rect width="${tw}" height="66" rx="8" fill="${C.bg}" stroke="${C.border}"/>
+    <text x="16" y="31" class="v">${v}</text><text x="16" y="54" class="m">${k}</text></g>`;
+
+  const cx0 = 56, cx1 = W - 32, cy0 = 266, cy1 = 366;
+  const max = Math.max(4, ...last.map((x) => x.count));
+  const top = Math.ceil(max / 4) * 4;
+  const X = (i) => cx0 + (i * (cx1 - cx0)) / (last.length - 1);
+  const Y = (v) => cy1 - (v / top) * (cy1 - cy0);
+  const pts = last.map((x, i) => `${X(i).toFixed(1)},${Y(x.count).toFixed(1)}`);
+  const grid = [0, 2, 4].map((k) => {
+    const v = (top / 4) * k, y = Y(v).toFixed(1);
+    return `<line x1="${cx0}" x2="${cx1}" y1="${y}" y2="${y}" stroke="${C.grid}"/>` +
+      `<text x="${cx0 - 10}" y="${+y + 5}" text-anchor="end" class="m">${v}</text>`;
+  }).join('');
+  const n = last.length - 1;
+  const xl = [0, 10, 20, n].map((i) =>
+    `<text x="${X(i).toFixed(1)}" y="${cy1 + 26}" text-anchor="${i === 0 ? 'start' : i === n ? 'end' : 'middle'}" class="m">${label(last[i].date)}</text>`).join('');
+  const marks = last.map((x, i) => x.count
+    ? `<circle cx="${X(i).toFixed(1)}" cy="${Y(x.count).toFixed(1)}" r="3.5" fill="${C.bg}" stroke="${C.sky}" stroke-width="2"/>` : '').join('');
+
+  // last 24 weeks, starting on a Sunday
+  const weeks = 24;
+  let s0 = Math.max(0, days.length - weeks * 7);
+  while (s0 < days.length && d(days[s0].date).getUTCDay() !== 0) s0++;
+  const recent = days.slice(s0);
+  const cs = 14, gap = 3, step = cs + gap, gx = 60, gy = 470;
+  let cells = '', months = '', lastMonth = -1;
+  const cols = Math.ceil(recent.length / 7);
+  recent.forEach((x, i) => {
+    const col = Math.floor(i / 7), dow = i % 7;
+    cells += `<rect x="${gx + col * step}" y="${gy + dow * step}" width="${cs}" height="${cs}" rx="2.5" fill="${C.levels[x.level]}"><title>${x.count} on ${x.date}</title></rect>`;
+    const m = d(x.date).getUTCMonth();
+    if (m !== lastMonth && dow === 0 && col < cols - 2) {
+      months += `<text x="${gx + col * step}" y="${gy - 10}" class="m">${MON[m]}</text>`;
+      lastMonth = m;
+    }
+  });
+  const wd = [[1, 'Mon'], [3, 'Wed'], [5, 'Fri']]
+    .map(([r, t]) => `<text x="${gx - 10}" y="${gy + r * step + 12}" text-anchor="end" class="m">${t}</text>`).join('');
+  const H = gy + 7 * step + 54;
+  const lstep = 16, legX = W - 24 - 5 * lstep - 40;
+  const legend = `<text x="${legX - 8}" y="${H - 20}" text-anchor="end" class="m">less</text>` +
+    C.levels.map((c, i) => `<rect x="${legX + i * lstep}" y="${H - 32}" width="13" height="13" rx="2.5" fill="${c}"/>`).join('') +
+    `<text x="${legX + 5 * lstep + 4}" y="${H - 20}" class="m">more</text>`;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${USER}: ${year} contributions in the last year, ${month} in the last 30 days, current streak ${plural(cur)}, longest ${plural(best)}">
+<style>
+  text{font-family:${MONO}}
+  .m{font-size:15px;fill:${C.muted}} .h{font-size:16px;fill:${C.text}} .v{font-size:26px;font-weight:700;fill:${C.blue}}
+  .line{stroke-dasharray:2000;stroke-dashoffset:2000;animation:draw 2.2s ease-out forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+</style>
+<defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="${C.blue}" stop-opacity=".45"/><stop offset="1" stop-color="${C.blue}" stop-opacity="0"/>
+</linearGradient></defs>
+<rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="12" fill="${C.panel}" stroke="${C.border}"/>
+<path d="M.5 44.5h${W - 1}" stroke="${C.border}"/>
+${dots(24, 22)}
+<text x="${W - 24}" y="27" text-anchor="end" class="m">~/activity</text>
+${tile(0, year, 'past year')}${tile(1, month, 'last 30 days')}${tile(2, plural(cur), 'current streak')}${tile(3, plural(best), 'longest streak')}
+<text x="24" y="${cy0 - 20}" class="h"><tspan fill="${C.blue}">$</tspan> plot --days 30</text>
+${grid}
+<polygon points="${cx0},${cy1} ${pts.join(' ')} ${cx1},${cy1}" fill="url(#fill)"/>
+<polyline class="line" points="${pts.join(' ')}" fill="none" stroke="${C.blue}" stroke-width="2.5" stroke-linejoin="round"/>
+${marks}${xl}
+<text x="24" y="${gy - 38}" class="h"><tspan fill="${C.blue}">$</tspan> calendar --weeks ${weeks}</text>
+${months}${wd}${cells}
+<text x="24" y="${H - 20}" class="m">updated ${days[days.length - 1].date}</text>
+${legend}
+</svg>
+`;
+}
+
 // ---- featured project cards ----------------------------------------------------
 // hook: the line shown under the name. desc: used when the repo has no description.
 const PINS = {
@@ -181,13 +267,15 @@ async function getRepo(name) {
   return res.json();
 }
 
+// Cards are 400px wide: two fit side by side on desktop, and on a phone each
+// one gets the full width instead of being squeezed into half of it.
 // All cards share one height (from the longest hook and description) so the grid lines up.
 function pinSVGs(repos) {
-  const W = 480;
+  const W = 400;
   const laid = repos.map((r) => ({
     r,
-    hook: wrap(PINS[r.name].hook, 47),
-    desc: wrap(r.description || PINS[r.name].desc, 51),
+    hook: wrap(PINS[r.name].hook, 38),
+    desc: wrap(r.description || PINS[r.name].desc, 41),
   }));
   const hookN = Math.max(...laid.map((x) => x.hook.length));
   const descN = Math.max(...laid.map((x) => x.desc.length));
@@ -223,9 +311,10 @@ ${foot}
 const days = await getDays();
 await mkdir(new URL('../assets/pins/', import.meta.url), { recursive: true });
 await writeFile(new URL('../assets/activity.svg', import.meta.url), activitySVG(days));
+await writeFile(new URL('../assets/activity-mobile.svg', import.meta.url), activityMobileSVG(days));
 const repos = [];
 for (const name of Object.keys(PINS)) repos.push(await getRepo(name));
 for (const [name, svg] of pinSVGs(repos)) {
   await writeFile(new URL(`../assets/pins/${name}.svg`, import.meta.url), svg);
 }
-console.log(`wrote assets/activity.svg (${days.length} days) and ${repos.length} project cards`);
+console.log(`wrote assets/activity.svg + activity-mobile.svg (${days.length} days) and ${repos.length} project cards`);
