@@ -35,8 +35,7 @@
   <text x="84" y="27" class="g" style="font-size:13px">sweta@github: ~</text>
 
   <text x="28" y="84" class="l l1"><tspan class="c">sweta@github</tspan><tspan class="g">:</tspan><tspan class="p">~</tspan><tspan class="g">$</tspan> whoami</text>
-  <text x="28" y="138" class="name l l2">sweta</text>
-  <rect x="28" y="150" width="230" height="2" fill="url(#glow)" class="l l2"/>
+  <g class="l l2" filter="url(#sh)"><g transform="rotate(-5 46 127)"><path d="M28 102l36.6 -1.9l-1.3 52.1l-36.6 -0.4z" fill="#b01420"/><text x="46" y="140" text-anchor="middle" style="font-family:Georgia,'Times New Roman',serif;font-size:40px;font-weight:700;fill:#fff4e2">s</text></g><g transform="rotate(3 85 123)"><path d="M67 98l35.4 2.8l-0.8 48.1l-36 2.8z" fill="#f6e7a1"/><text x="85" y="136" text-anchor="middle" style="font-family:Arial,Helvetica,sans-serif;font-size:40px;font-weight:700;fill:#1d3557">w</text></g><g transform="rotate(-3 124 128)"><path d="M106 103l38.3 -0.0l1.9 48.4l-36.7 2.0z" fill="#efe6d2"/><text x="124" y="141" text-anchor="middle" style="font-family:'Courier New',Courier,monospace;font-size:40px;font-weight:700;fill:#2b2320">e</text></g><g transform="rotate(5 163 124)"><path d="M145 99l35.3 -1.8l1.2 52.9l-35.2 -0.7z" fill="#1d3557"/><text x="163" y="137" text-anchor="middle" style="font-family:Georgia,'Times New Roman',serif;font-size:40px;font-weight:700;fill:#f1e6cf">t</text></g><g transform="rotate(-4 202 126)"><path d="M184 101l38.5 1.8l-1.9 48.9l-35.8 2.0z" fill="#f3cfc6"/><text x="202" y="139" text-anchor="middle" style="font-family:Impact,'Arial Black',sans-serif;font-size:40px;font-weight:700;fill:#a3121e">a</text></g></g>
 
   <text x="28" y="192" class="l l3"><tspan class="c">sweta@github</tspan><tspan class="g">:</tspan><tspan class="p">~</tspan><tspan class="g">$</tspan> cat about.txt</text>
   <text x="28" y="220" class="l l4">second-year IT student in Kolkata.</text>
