@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/terminal-mobile.svg"/>
-  <img src="assets/terminal.svg" alt="$ whoami: sweta. second-year IT student in Kolkata. sleeps, codes occasionally. trying to make tech a little cooler: friendly on the outside, secure underneath. four glowing pixel stars." width="100%"/>
+  <img src="assets/terminal.svg" alt="$ whoami: sweta. second-year IT student in Kolkata. sleeps, codes occasionally. trying to make tech a little cooler: friendly on the outside, secure underneath. scrapbook collage with newspaper stars and a ribbon that reads: change is scary but so is staying the same." width="100%"/>
 </picture>
 
 <p>
