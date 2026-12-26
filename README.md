@@ -32,17 +32,6 @@ reading     kafka
   └ for fun. apparently.
 ```
 
-## `/things-i-made`
-
-<p align="center">
-<a href="https://github.com/swetajha3/passpay-escrow"><img src="assets/pins/passpay-escrow.svg" alt="passpay-escrow: crypto, minus the part where you lose your seed phrase. built for a stellar hackathon." width="400"/></a>
-<a href="https://github.com/swetajha3/Agentshield"><img src="assets/pins/Agentshield.svg" alt="Agentshield: an AI agent with your card is fine. an AI agent with your card and no rules is a story." width="400"/></a>
-<a href="https://swetajha3.github.io/ascii-tree/"><img src="assets/pins/ascii-tree.svg" alt="ascii-tree: a christmas tree made of text that you decorate by waving at your webcam." width="400"/></a>
-<a href="https://swetajha3.github.io/digital-photobooth/"><img src="assets/pins/digital-photobooth.svg" alt="digital-photobooth: the photobooth, minus the queue and the coins." width="400"/></a>
-</p>
-
-the rest live in [repositories](https://github.com/swetajha3?tab=repositories), in various states of finished.
-
 ## `/beyond-code`
 
 - 📚 **reading** &nbsp;Kafka, Plath, Camus, Woolf. light, cheerful stuff.
@@ -53,12 +42,5 @@ the rest live in [repositories](https://github.com/swetajha3?tab=repositories), 
 ## `/tools`
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,go,java,tailwind,firebase,rust,solidity&theme=dark" alt="React, Next.js, TypeScript, JavaScript, Go, Java, Tailwind, Firebase, Rust, Solidity"/>
-
-## `/activity`
-
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/activity-mobile.svg"/>
-  <img src="assets/activity.svg" alt="contributions over the last 30 days" width="100%"/>
-</picture>
 
 <p align="center"><sub><code>sweta@github:~$ logout</code> · thanks for stopping by</sub></p>
