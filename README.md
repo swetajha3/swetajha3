@@ -24,7 +24,6 @@ i like building things that feel a little more fun to use than they strictly nee
 <p align="center">
 <img src="assets/scrap/reading.svg" alt="reading: Kafka, Plath, Camus, Woolf. light, cheerful stuff." width="400"/>
 <a href="https://letterboxd.com/tawishes/"><img src="assets/scrap/watching.svg" alt="watching: anything from Interstellar to Little Women. it all gets logged on letterboxd." width="400"/></a>
-<img src="assets/scrap/hackathons.svg" alt="hackathons: 3rd prize &amp; a track win at CodeVoyage, top 30 at HackNPitch. mostly there for the deadline that turns ideas into code." width="400"/>
 <a href="https://swetajha3.github.io"><img src="assets/scrap/experiments.svg" alt="experiments: a photobooth, a tree made of text, a robot that gives tours of my portfolio. none of them were asked for." width="400"/></a>
 </p>
 
