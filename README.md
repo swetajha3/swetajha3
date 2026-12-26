@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/terminal-mobile.svg"/>
-  <img src="assets/terminal.svg" alt="$ whoami: sweta. second-year IT student in Kolkata. sleeps, codes occasionally. trying to make tech a little cooler: friendly on the outside, secure underneath." width="100%"/>
+  <img src="assets/terminal.svg" alt="$ whoami: sweta. second-year IT student in Kolkata. sleeps, codes occasionally. trying to make tech a little cooler: friendly on the outside, secure underneath. $ node stars.js draws four pixel stars made of code: 1am ideas, hackathons, films, kafka." width="100%"/>
 </picture>
 
 <p>
