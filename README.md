@@ -10,7 +10,7 @@
   <a href="https://letterboxd.com/tawishes/"><img src="assets/scrap/link-letterboxd.svg" alt="letterboxd"/></a>
 </p>
 
-i like building things that feel a little more fun to use than they strictly need to be. most of what's here started at a hackathon, or at 1am with an idea that seemed reasonable at the time.
+i like building things that feel a little more fun to use than they strictly need to be. most of what's here started at 1am, with an idea that seemed reasonable at the time.
 
 <h3><img src="assets/scrap/h-currently.svg" alt="/currently"/></h3>
 
