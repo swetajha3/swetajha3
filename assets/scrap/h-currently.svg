@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="195" height="52" viewBox="0 0 195 52" role="img" aria-label="/currently">
+<style>text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#2b2320}.r{fill:#a3121e;font-weight:700}.b{font-weight:700}.w{fill:#c9d1d9}.g{fill:#8b949e}.c{fill:#3fb950}.p{fill:#2f81f7}.cur{animation:k 1.1s steps(1) infinite}@keyframes k{50%{opacity:0}}@media (prefers-reduced-motion:reduce){.cur{animation:none}}</style>
+<defs>
+<pattern id="gh" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#efe0c8"/><path d="M0 0h7v14h-7z" fill="#b01420" opacity=".55"/><path d="M0 0h14v7h-14z" fill="#b01420" opacity=".55"/></pattern>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity=".45"/></filter>
+<linearGradient id="pr"><stop offset="0" stop-color="#a80f1c"/><stop offset=".3" stop-color="#e02f3b"/><stop offset="1" stop-color="#5e0710"/></linearGradient></defs>
+<g filter="url(#sh)"><path d="M8 8H187V44L183.0 39.4L172.6 42.9L161.4 41.3L154.4 40.2L143.2 41.3L134.6 40.8L124.9 42.8L118.1 40.5L107.5 43.7L98.6 41.7L88.4 40.0L83.4 41.4L70.4 40.6L62.8 41.1L52.4 39.5L46.1 42.3L34.8 42.3L29.2 42.5L18.9 42.5L8.0 41.2L8 44Z" fill="#efe6d2"/></g><g transform="translate(20,14) rotate(-32)" opacity=".93"><rect x="-22" y="-8" width="44" height="16" fill="url(#gh)"/></g><text x="40" y="34" font-size="22" class="b"><tspan class="r">/</tspan>currently</text>
+</svg>

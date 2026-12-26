@@ -3,44 +3,43 @@
   <img src="assets/terminal.svg" alt="$ whoami: sweta. second-year IT student in Kolkata. sleeps, codes occasionally. trying to make tech a little cooler: friendly on the outside, secure underneath. scrapbook collage with newspaper stars and a ribbon that reads: change is scary but so is staying the same." width="100%"/>
 </picture>
 
-<p>
-  <a href="https://swetajha3.github.io"><img src="https://img.shields.io/badge/~/portfolio-161b22?style=flat-square&logo=githubpages&logoColor=2f81f7" alt="portfolio"/></a>
-  <a href="https://www.linkedin.com/in/swetuhh"><img src="https://img.shields.io/badge/linkedin-161b22?style=flat-square&logo=linkedin&logoColor=2f81f7" alt="LinkedIn"/></a>
-  <a href="https://x.com/eeeaaaano"><img src="https://img.shields.io/badge/x-161b22?style=flat-square&logo=x&logoColor=2f81f7" alt="X"/></a>
-  <a href="https://letterboxd.com/tawishes/"><img src="https://img.shields.io/badge/letterboxd-161b22?style=flat-square&logo=letterboxd&logoColor=2f81f7" alt="Letterboxd"/></a>
+<p align="center">
+  <a href="https://swetajha3.github.io"><img src="assets/scrap/link-portfolio.svg" alt="portfolio"/></a>
+  <a href="https://www.linkedin.com/in/swetuhh"><img src="assets/scrap/link-linkedin.svg" alt="linkedin"/></a>
+  <a href="https://x.com/eeeaaaano"><img src="assets/scrap/link-x.svg" alt="x"/></a>
+  <a href="https://letterboxd.com/tawishes/"><img src="assets/scrap/link-letterboxd.svg" alt="letterboxd"/></a>
 </p>
 
 i like building things that feel a little more fun to use than they strictly need to be. most of what's here started at a hackathon, or at 1am with an idea that seemed reasonable at the time.
 
-## `/currently`
+<h3><img src="assets/scrap/h-currently.svg" alt="/currently"/></h3>
 
-```text
-building    passpay-escrow
-  └ passkeys, not seed phrases.
-    no 24 words on a sticky note
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/scrap/currently-mobile.svg"/>
+  <img src="assets/scrap/currently.svg" alt="currently. building: passpay-escrow: passkeys, not seed phrases. no 24 words on a sticky note. tinkering: idea-machine: it names your song for you. poking at: go: by way of a stellar wallet. practising: dsa, in java: one leetcode problem a day. reading: kafka: for fun. apparently." width="100%"/>
+</picture>
 
-tinkering   idea-machine
-  └ it names your song for you
+<h3><img src="assets/scrap/h-beyond-code.svg" alt="/beyond-code"/></h3>
 
-poking at   go
-  └ by way of a stellar wallet
+<p align="center">
+<img src="assets/scrap/reading.svg" alt="reading: Kafka, Plath, Camus, Woolf. light, cheerful stuff." width="400"/>
+<a href="https://letterboxd.com/tawishes/"><img src="assets/scrap/watching.svg" alt="watching: anything from Interstellar to Little Women. it all gets logged on letterboxd." width="400"/></a>
+<img src="assets/scrap/hackathons.svg" alt="hackathons: 3rd prize &amp; a track win at CodeVoyage, top 30 at HackNPitch. mostly there for the deadline that turns ideas into code." width="400"/>
+<a href="https://swetajha3.github.io"><img src="assets/scrap/experiments.svg" alt="experiments: a photobooth, a tree made of text, a robot that gives tours of my portfolio. none of them were asked for." width="400"/></a>
+</p>
 
-practising  dsa, in java
-  └ one leetcode problem a day
+some of the films also ended up in a [film diary i built](https://swetajha3.github.io/movie-diary/), for no good reason.
 
-reading     kafka
-  └ for fun. apparently.
-```
+<h3><img src="assets/scrap/h-tools.svg" alt="/tools"/></h3>
 
-## `/beyond-code`
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/scrap/tools-mobile.svg"/>
+  <img src="assets/scrap/tools.svg" alt="tools: React, Next.js, TypeScript, JavaScript, Go, Java, Tailwind, Firebase, Rust, Solidity" width="100%"/>
+</picture>
 
-- 📚 **reading** &nbsp;Kafka, Plath, Camus, Woolf. light, cheerful stuff.
-- 🎬 **watching** &nbsp;anything from *Interstellar* to *Little Women*. it all gets logged on [letterboxd](https://letterboxd.com/tawishes/), and some of it in a [film diary i built](https://swetajha3.github.io/movie-diary/) for no good reason.
-- 🏁 **hackathons** &nbsp;3rd prize & a track win at CodeVoyage, top 30 at HackNPitch. mostly there for the deadline that turns ideas into code.
-- 🧪 **unnecessary experiments** &nbsp;a photobooth, a tree made of text, a robot that gives tours of [my portfolio](https://swetajha3.github.io). none of them were asked for.
+<br/>
 
-## `/tools`
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,go,java,tailwind,firebase,rust,solidity&theme=dark" alt="React, Next.js, TypeScript, JavaScript, Go, Java, Tailwind, Firebase, Rust, Solidity"/>
-
-<p align="center"><sub><code>sweta@github:~$ logout</code> · thanks for stopping by</sub></p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/scrap/footer-mobile.svg"/>
+  <img src="assets/scrap/footer.svg" alt="$ logout. thanks for stopping by" width="100%"/>
+</picture>
