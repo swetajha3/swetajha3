@@ -58,7 +58,7 @@ the rest live in [repositories](https://github.com/swetajha3?tab=repositories), 
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/activity-mobile.svg"/>
-  <img src="assets/activity.svg" alt="contribution activity: totals, streaks, the last 30 days and the contribution calendar" width="100%"/>
+  <img src="assets/activity.svg" alt="contributions over the last 30 days" width="100%"/>
 </picture>
 
 <p align="center"><sub><code>sweta@github:~$ logout</code> · thanks for stopping by</sub></p>
